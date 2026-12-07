@@ -1,0 +1,49 @@
+body {
+    background: #f1f4f9;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #243b63;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.form-control {
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.elev-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    overflow-wrap: anywhere;
+}
+
+.elev-card h5 {
+    color: #243b63;
+    font-weight: bold;
+}
+
+.elev-card p {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.empty-message {
+    text-align: center;
+    color: #777;
+    padding: 30px;
+}
